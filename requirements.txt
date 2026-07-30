@@ -1,0 +1,22 @@
+# Core packages actually imported by the scripts in this project (1-7).
+# Install with:  pip install -r requirements.txt
+# (Run `pip freeze > requirements-full.txt` if you ever need the full
+# dependency tree with exact sub-dependency versions.)
+
+langchain==1.3.14                # core LangChain: prompts, chains, LCEL
+langchain-community==0.4.2       # community integrations: TextLoader, PyPDFLoader, FAISS
+langchain-core==1.5.2            # base abstractions: ChatPromptTemplate, output parsers
+langchain-text-splitters==1.1.2  # RecursiveCharacterTextSplitter and friends
+langchain-huggingface==1.2.2     # HuggingFaceEmbeddings wrapper
+langchain-openai==1.4.1          # ChatOpenAI wrapper for OpenAI chat models
+langsmith==0.10.12               # tracing/observability client used by LangSmith dashboard
+
+faiss-cpu==1.14.3                # local vector similarity search index (FAISS)
+sentence-transformers==5.6.1     # backend used by all-MiniLM-L6-v2 embedding model
+transformers==5.14.1             # HuggingFace transformers (model loading)
+torch==2.13.0                    # deep learning backend required by sentence-transformers
+huggingface_hub==1.25.1          # downloads embedding models from the HF Hub
+
+pypdf==6.14.2                    # PDF parsing backend used by PyPDFLoader
+openai==2.50.0                   # OpenAI Python SDK used under the hood by ChatOpenAI
+python-dotenv==1.2.2             # loads OPENAI_API_KEY / LANGSMITH_* from .env
