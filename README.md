@@ -119,3 +119,7 @@ python 7_langsmith.py
   the `allow_dangerous_deserialization=True` kwarg (not
   `allow_dangerous_code_execution`) — only load index files you created
   or trust, since loading unpickles Python objects.
+
+## License
+
+[MIT](LICENSE)
